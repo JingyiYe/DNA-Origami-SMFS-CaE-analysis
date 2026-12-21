@@ -1,4 +1,4 @@
-function LA_hires_passive_split()
+function hires_passive_split()
 %% This function splits up data files out of hi res data that has been processed (*_bounds.mat)
 
 % saves it as a "pdata" structure so can use with scripts for minis or
