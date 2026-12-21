@@ -1,4 +1,4 @@
-function GheCalibrate()
+function Calibrate()
 % This function talks to the TweezerCalib2.1 suite of functions and
 % performs calibration based on power spectra of trapped beads.
 % TweezerCalib2.1 is very powerful, but it does a lot of things we don't
