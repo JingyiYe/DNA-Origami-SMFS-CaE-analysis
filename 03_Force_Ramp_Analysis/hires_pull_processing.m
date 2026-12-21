@@ -1,4 +1,4 @@
-function LA_hires_pull_processing(Construct)
+function hires_pull_processing(Construct)
 %% This function is a first attempt at processing hi-res pulling data
 % It will: 
 % 1. concatenate the data of a hires file
