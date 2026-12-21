@@ -1,4 +1,4 @@
-function pdata = CK_FindRampBoundariesMini(ClearExisting)
+function pdata = FindRampBoundariesMini(ClearExisting)
 
 %%
 if nargin<1
