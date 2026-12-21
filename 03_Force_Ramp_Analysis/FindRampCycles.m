@@ -1,4 +1,4 @@
-function [RLegs,ULegs] = CK_FindRampCycles(t,x,fS,Boundaries)
+function [RLegs,ULegs] = FindRampCycles(t,x,fS,Boundaries)
 
 %% Divide data into cycles
 % plot x vs. t
