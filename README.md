@@ -9,6 +9,7 @@ This repository contains MATLAB and Python scripts and a Google Colab notebook f
 ```text
 DNA-Origami-SMFS-CaE-analysis/
 ├── README.md
+├── WorkedExample.m
 ├── LICENSE
 ├── 01_Optical_tweezers_calibration/
 │   ├── README.md
