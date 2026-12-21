@@ -77,7 +77,7 @@ The software environment reported in the protocol is:
 | Structural post-processing | Python 3.10; MDTraj 1.9.9; scikit-learn 1.2.2; NumPy; SciPy; pandas; Matplotlib; seaborn |
 | Structural visualization and interaction analysis | ChimeraX 1.7; ProteinTools web server |
 
-The calibration scripts require the corresponding laboratory software, input formats and additional third-party MATLAB functions. The calibration-related dependencies include `GheCalibrate_ReadHighFreqFile`, `GheCalibrate_ProcessOneDetector`, `GheCalibrate_OrganizeResults`, `GheCalibrate_PlotFits`, `MakeOffsetFiles_InputParamDialog` and `MakeOffsetFiles_ProcessSingleFile`. These auxiliary functions must be obtained separately from the appropriate software source. The downstream example below starts from saved HMM results and does not require instrument calibration.
+The calibration scripts require the corresponding laboratory software, input formats and additional third-party MATLAB functions. These auxiliary functions must be obtained separately from the appropriate software source. The downstream example below starts from saved HMM results and does not require instrument calibration.
 
 ## Getting started
 
