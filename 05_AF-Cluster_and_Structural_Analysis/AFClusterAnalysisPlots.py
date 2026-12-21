@@ -7,7 +7,7 @@ Created on Wed Dec  2 09:43:44 2026
 
 # -*- coding: utf-8 -*-
 """
-CC_AFCluster_Analysis_Plots_v2.py
+AFClusterAnalysisPlots.py
 
 Analyze and visualize AF-Cluster structural ensembles for publication:
   1. Filter and summarize generated vs. retained PDB models.
