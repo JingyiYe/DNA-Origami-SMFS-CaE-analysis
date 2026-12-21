@@ -1,4 +1,4 @@
-function [rates, N, CI, doubleEx] = LA_hmm_lifetimes_n_v2(force_path, n)
+function [rates, N, CI, doubleEx] = hmm_lifetimes_n_v2(force_path, n)
 % this code takes in the force path(state trajectory) from the HMM, loops 
 % through and finds the lifetimes, and then finds the distributions and 
 % fits them. It needs a HMM state assignment array.
