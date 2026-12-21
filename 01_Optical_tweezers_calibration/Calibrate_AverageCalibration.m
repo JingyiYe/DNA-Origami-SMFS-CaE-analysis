@@ -1,9 +1,9 @@
-function GheCalibrate_AverageCalibration()
+function Calibrate_AverageCalibration()
 % Load several calibration files and average them together for a better
 % estimation of the stiffness and the alpha coefficients. You can generate
-% the calibration files apriori using 'GheCalibrate.m'
+% the calibration files apriori using 'Calibrate.m'
 %
-% USE: GheCalibrate_AverageCalibration()
+% USE: Calibrate_AverageCalibration()
 %
 % Gheorghe Chistol, 10 Feb 2012
 
@@ -74,7 +74,7 @@ global analysisPath;
     avCal.beadRadiusA = unique(avCal.beadRadiusA);
     avCal.beadRadiusB = unique(avCal.beadRadiusB);
     if length(avCal.beadRadiusA)~=1 || length(avCal.beadRadiusB)~=1
-        error('GheCalibrate_AverageCalibration: Bead sizes are not all the same :(');
+        error('Calibrate_AverageCalibration: Bead sizes are not all the same :(');
     end
     
     avCal.alphaAX      = mean(avCal.alphaAX_list);
