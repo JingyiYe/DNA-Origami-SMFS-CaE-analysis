@@ -1,11 +1,11 @@
 
-function LA_pyHMM_oneMolecule()
+function pyHMM_oneMolecule()
 %% this function uses the python HMM library to analyze multiple data files.
 
 % the function needs _split.mat files which have been cropped to one trap
 % position. It runs the python script through a matlab shell.
 
-% the dependencies are: LA_pyHMM2.m, LA_hmm_lifetimes_n_v2.m
+% the dependencies are: pyHMM2.m, hmm_lifetimes_n_v2.m
 
 % the function tests different numbers of states and different initial Tij
 % values. It picks the best one (based on BIC) and keeps it.
@@ -61,7 +61,7 @@ for nFile = 1:numel(dfile)
     
     for n =1:maxN-minN+1
         for i = 1:length(bias)
-            [tempMu{n, i}, tempSigma{n, i}, tempTraj{n, i}, tempBIC(n, i), tempTij{n,i}] = LA_pyHMM2(pdata.Y_force, minN+n-1, bias(i));
+            [tempMu{n, i}, tempSigma{n, i}, tempTraj{n, i}, tempBIC(n, i), tempTij{n,i}] = pyHMM2(pdata.Y_force, minN+n-1, bias(i));
         end
     end
         
@@ -77,7 +77,7 @@ for nFile = 1:numel(dfile)
     mu{nFile} = tempMu{bestN, bestBias};
     sigma{nFile} = tempSigma{bestN, bestBias};
     trajectory{nFile} = tempTraj{bestN, bestBias};
-    [k{nFile}, Nij{nFile}, CI{nFile}] = LA_hmm_lifetimes_n_v2(trajectory{nFile}, bestN+minN-1);
+    [k{nFile}, Nij{nFile}, CI{nFile}] = hmm_lifetimes_n_v2(trajectory{nFile}, bestN+minN-1);
     
     %plots the data with the fit overlaid. Again, not necessary but nice to
     %check.
