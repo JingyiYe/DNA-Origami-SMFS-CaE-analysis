@@ -7,10 +7,10 @@ function rip_data = unfold_finder()
 
 % Call it like: rip_data{file#}{pull#} = [index force extension contour];
 
-% Be sure to run CK_FindRampBoundariesMini before running code. It should
+% Be sure to run FindRampBoundariesMini before running code. It should
 % work with either a mini or hi-res file. (See variables to change below).
 % Also dependent on XWLCContour.m, FilterAndDecimate.m, and
-% CK_FindRampCycles.m
+% FindRampCycles.m
 
 % Perhaps need to play with the threshold of standard deviation. 
 
@@ -68,7 +68,7 @@ for k = 1:numel(dfile);
 %     t = t(1:filter_wnd:end);
 
     %% Split the data into pulling cycles       
-    [RLegs,ULegs] = CK_FindRampCycles(t,x,1000,pdata.RampBoundaries); 
+    [RLegs,ULegs] = FindRampCycles(t,x,1000,pdata.RampBoundaries); 
     
     RLegs = round(RLegs);
     ULegs = round(ULegs);
