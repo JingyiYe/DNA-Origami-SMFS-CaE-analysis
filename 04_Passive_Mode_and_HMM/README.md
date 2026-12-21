@@ -13,7 +13,7 @@ The main Bell plot uses states 1 and 2. The optional `pyHMM\_oneMolecule23.m` re
 
 ## From fitted forces to residue counts
 
-`DO\_forceToAA(Fu, Fi, N)` returns the estimated folded residue count for state force `Fi` relative to unfolded force `Fu`, both in pN. See the [worked example](../README.md#reproduce-supplementary-table-8) and Supplementary Note 1.
+`DO\_forceToAA(Fu, Fi, N)` returns the estimated folded residue count for state force `Fi` relative to unfolded force `Fu`, both in pN. See the [worked example](../WorkedExample.m) and Supplementary Note 1.
 
 Check the state labels and dwell definitions before comparing kinetic fits. The original kinetics routine uses elapsed sample intervals, while the visualization counts both endpoints and reports milliseconds.
 
