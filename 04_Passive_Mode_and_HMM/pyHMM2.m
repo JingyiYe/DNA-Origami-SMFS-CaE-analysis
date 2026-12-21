@@ -1,8 +1,8 @@
-function [mu, sigma, trajectory, BIC, Tij] = LA_pyHMM2(force, num_states, diagonal_bias)
+function [mu, sigma, trajectory, BIC, Tij] = pyHMM2(force, num_states, diagonal_bias)
 %% this function will implement the python HMMlearn library to analyze
 % passive data
 
-% it is different from LA_pyHMM in that it is designed to be called from
+% it is different from pyHMM in that it is designed to be called from
 % within a loop, rather than a stand-alone function. This should allow for
 % testing different numbers of states to find the optimum fit, without 
 % having to do a bunch of modifications to the python part.
