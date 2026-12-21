@@ -1,4 +1,4 @@
-function rip_data = LA_unfold_finder()
+function rip_data = unfold_finder()
 
 % this function takes in a pulling file and finds unfolding transitions,
 % the forces, the extension, and the contour length (see initialization).
