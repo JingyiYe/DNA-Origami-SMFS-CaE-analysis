@@ -69,7 +69,7 @@ ylim(ax2, [3, 7.5]);
 %% 3. Extract Dwell Times
 AllDwells = cell(1, nstates);
 for k = 1:nstates
-    AllDwells{k} = CC_GetDwells(traj, k);
+    AllDwells{k} = GetDwells(traj, k);
 end
 
 %% 4. Plot Survival Probabilities (1 - CDF) and Single-Exponential Fits
@@ -114,7 +114,7 @@ if ~isempty(plotHandles)
 end
 
 %% Helper Function
-function dwells = CC_GetDwells(traj, statenumber)
+function dwells = GetDwells(traj, statenumber)
     state = find(traj == statenumber);
     notstate = find(traj ~= statenumber);
     dwells = [];
