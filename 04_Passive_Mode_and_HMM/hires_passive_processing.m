@@ -1,4 +1,4 @@
-function LA_hires_passive_processing()
+function hires_passive_processing()
 %% This function is a first attempt at processing hi-res passive data
 % It will (hopefully): 
 % 1. concatenate the data of a hires file and plot force vs time.
